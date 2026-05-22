@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Javascript</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background-color: #f0f8ff;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .box{
+            background: white;
+            width: 350px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        h1{
+            color: #0077cc;
+        }
+
+        p{
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>Hasil Nilai Siswa</h1>
+
+        <p id="nama"></p>
+        <p id="nilai"></p>
+        <p id="hasil"></p>
+    </div>
+
+    <script>
+        // JS Variables
+        let nama = "Naufal";
+        let nilai = 82;
+
+        // Menampilkan data
+        document.getElementById("nama").innerHTML =
+        "Nama Siswa : " + nama;
+
+        document.getElementById("nilai").innerHTML =
+        "Nilai : " + nilai;
+
+        // If Conditions
+        if (nilai >= 75) {
+            document.getElementById("hasil").innerHTML =
+            "Keterangan : LULUS";
+        } else {
+            document.getElementById("hasil").innerHTML =
+            "Keterangan : TIDAK LULUS";
+        }
+    </script>
+
+</body>
+</html>
